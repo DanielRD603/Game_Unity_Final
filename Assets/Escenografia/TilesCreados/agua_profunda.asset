@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 303a4b4402b5f7f4c80472e98d8532c2, type: 3}
+  m_Name: agua_profunda
+  m_EditorClassIdentifier: Assembly-CSharp::TileAnimado
+  cuadros:
+  - {fileID: 21300000, guid: 5094ed05cce823444abe26bf11f7938e, type: 3}
+  - {fileID: 21300000, guid: 76a6e27fe8d1ae24899a09532d21bdb2, type: 3}
+  velocidad: 1.5
+  colision: 2
